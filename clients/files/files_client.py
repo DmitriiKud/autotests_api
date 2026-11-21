@@ -24,15 +24,12 @@ class FilesClient(APIClient):
     @allure.step("Create file")
     def create_file_api(self, request: CreateFileRequestSchema) -> Response:
         """
-        Метод создания файла.
-
-        :param request: Словарь с filename, directory, upload_file.
-        :return: Ответ от сервера в виде объекта httpx.Response
+        Upload a file using the filename and directory in the request.
         """
         return self.post(
             "/api/v1/files",
             data=request.model_dump(by_alias=True, exclude={'upload_file'}),
-            files={"upload_file": open(request.upload_file, 'rb')}
+            files={"upload_file": request.upload_file.read_bytes()}
         )
 
     @allure.step("Delete file by id {file_id}")
