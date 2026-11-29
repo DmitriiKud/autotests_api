@@ -1,4 +1,7 @@
-from pydantic import BaseModel, HttpUrl, FilePath
+from pathlib import Path
+from typing import Self
+
+from pydantic import BaseModel, HttpUrl, FilePath, DirectoryPath
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -24,6 +27,13 @@ class Settings(BaseSettings):
 
     test_data: TestDataConfig
     http_client: HTTPClientConfig
+    allure_results_dir: DirectoryPath
+
+    @classmethod
+    def initialize(cls) -> Self:
+        allure_results_dir = Path("allure-results")
+        allure_results_dir.mkdir(exist_ok=True)
+        return cls(allure_results_dir=allure_results_dir)
 
 
-settings = Settings()
+settings = Settings.initialize()
