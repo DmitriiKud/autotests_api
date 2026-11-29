@@ -1,13 +1,15 @@
-from pathlib import Path
+import platform
+import sys
 
 from config import settings
 
 
-def create_allure_environment_file(results_dir: Path) -> None:
-    environment = settings.model_dump(mode="json")
-    environment["allure_results_dir"] = str(results_dir)
-    items = [f"{key}={value}" for key, value in environment.items()]
-    properties = "\n".join(items).replace("\\", "\\\\")
-    (results_dir / "environment.properties").write_text(
-        properties + "\n", encoding="utf-8"
-    )
+def create_allure_environment_file():
+    items = [f'{key}={value}' for key, value in settings.model_dump().items()]
+    items.append(f'os_info={platform.system()}, {platform.release()}')
+    items.append(f'python_version={sys.version}')
+
+    properties = '\n'.join(items)
+
+    with open(settings.allure_results_dir.joinpath('environment.properties'), 'w+') as file:
+        file.write(properties)
