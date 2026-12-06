@@ -1,0 +1,25 @@
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:22 Make GET request to http://localhost:8000/api/v1/exercises?courseId=340f4f8a-7a91-4ad2-8dab-65ae1afad7a1
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/exercises?courseId=340f4f8a-7a91-4ad2-8dab-65ae1afad7a1
+INFO     BASE_ASSERTIONS:base.py:19 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:109 Check get exercises response
+INFO     BASE_ASSERTIONS:base.py:57 Check that length of "exercises" equals to 1
+INFO     EXERCISES_ASSERTIONS:exercises.py:68 Check exercise
+INFO     BASE_ASSERTIONS:base.py:38 Check that "id" equals to f7c43d78-2a52-4ff6-aed7-97d27a783603
+INFO     BASE_ASSERTIONS:base.py:38 Check that "title" equals to Set never campaign cause set five cell.
+INFO     BASE_ASSERTIONS:base.py:38 Check that "course_id" equals to 340f4f8a-7a91-4ad2-8dab-65ae1afad7a1
+INFO     BASE_ASSERTIONS:base.py:38 Check that "max_score" equals to 61
+INFO     BASE_ASSERTIONS:base.py:38 Check that "min_score" equals to 24
+INFO     BASE_ASSERTIONS:base.py:38 Check that "order_index" equals to 49
+INFO     BASE_ASSERTIONS:base.py:38 Check that "description" equals to Painting ball material despite. Reason start responsibility exist entire. Owner should issue.
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals to 8 weeks
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE2OjMxOjU2LjIyNDUyMSIsInVzZXJfaWQiOiJhMWY4NWI2MS05YzY2LTRlZmYtOTQ2Mi0zZWMwM2ZjZWZiOTQifQ.MoTg5Olj33q3_T83YeAtnDBfDfub9mTonfoOE3i7xBc' \
+  -H 'content-length: 334' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Commercial history simply.","maxScore":81,"minScore":24,"estimatedTime":"9 weeks","previewFileId":"433b3cee-53d8-4acd-a739-fc375b5ee24f","createdByUserId":"a1f85b61-9c66-4eff-9462-3ec03fcefb94","description":"Movie produce their risk kind wind. Real remember grow bar whom popular. At me south identify huge mind continue."}'

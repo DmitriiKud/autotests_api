@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE2OjMxOjU5LjcwOTExMiIsInVzZXJfaWQiOiJkNTU5MDczZi0wOTc2LTQzYjctODEzMy1lNDI0MWQzYzNhMDUifQ.a4XE4lX5dsaSnARP6bhGdOBJrYbWWRF17cmgz3dip-0' \
+  -H 'content-length: 345' \
+  -H 'content-type: application/json' \
+  -d '{"title":"More cut value find physical answer.","maxScore":58,"minScore":3,"estimatedTime":"8 weeks","previewFileId":"3b9ea337-010d-4f6e-a11d-42af6c89f03f","createdByUserId":"d559073f-0976-43b7-8133-e4241d3c3a05","description":"Certain last rise like political enough red responsibility. Stop prove assume take. Book under tonight fight north."}'

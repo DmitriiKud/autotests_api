@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE2OjMxOjU4LjcwNzAwMyIsInVzZXJfaWQiOiJhY2RmOTUwNy0zMWRlLTQ1ZGMtYjU3Yi1iYzlkZTg2OTE2NTIifQ.kf9wSqZKVGKc9lKx9DFfo-C1-Uqr8fBeDpWKToBSJxI' \
+  -H 'content-length: 390' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Man view wrong value officer require machine.","maxScore":58,"minScore":13,"estimatedTime":"5 weeks","previewFileId":"e265da1b-11c2-4870-b92c-bcba11b9070c","createdByUserId":"acdf9507-31de-45dc-b57b-bc9de8691652","description":"Subject middle ever maybe. Court artist make civil.\nSouthern network none. Your speech then hundred each join. Identify together without us own wind."}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE2OjMxOjU3Ljk1NTkzNCIsInVzZXJfaWQiOiI5YmY4N2UxMC00ZGYzLTRiNzYtYTczNi1kNGRlYjFmZTZiN2MifQ.jjo0dSFhAEVaTcMIFK66EpOi-DAfAUO2sGGAVqV0gQk' \
+  -H 'content-length: 384' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Reason fill five door.","maxScore":57,"minScore":3,"estimatedTime":"2 weeks","previewFileId":"4e0804eb-0f32-4c90-acb4-19a26813718f","createdByUserId":"9bf87e10-4df3-4b76-a736-d4deb1fe6b7c","description":"Rock miss general class million some as. Cut situation major perform sense.\nBit item scene. Trouble nor ball paper ready somebody for. Environmental foot organization."}'

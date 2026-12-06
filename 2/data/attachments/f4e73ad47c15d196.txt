@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE2OjMxOjU2Ljk1MzM4OSIsInVzZXJfaWQiOiI1NWRkMGYwZi1kNGMwLTQxMjUtODE2MC1hOTdmZTY4OGIxYjIifQ.pq158c9RBh3cUvjgKlKNmlxCsu2YfuES4OVt4lCIJtE' \
+  -H 'content-length: 408' \
+  -H 'content-type: application/json' \
+  -d '{"title":"General dark force evidence class idea rise.","maxScore":69,"minScore":30,"estimatedTime":"4 weeks","previewFileId":"8157c7fe-a8f3-4d23-a8d4-38d2f011562e","createdByUserId":"55dd0f0f-d4c0-4125-8160-a97fe688b1b2","description":"Expert world goal medical themselves might chair. Long decade most skin.\nWin future join property mission main reflect interesting.\nExperience second way brother look."}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/e7acf1bf-e4fd-43b8-830a-86d2f7e5126d' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE2OjMxOjU2LjIyNDUyMSIsInVzZXJfaWQiOiJhMWY4NWI2MS05YzY2LTRlZmYtOTQ2Mi0zZWMwM2ZjZWZiOTQifQ.MoTg5Olj33q3_T83YeAtnDBfDfub9mTonfoOE3i7xBc' \
+  -H 'content-length: 280' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Play green thank recent environment lead police.","maxScore":87,"minScore":3,"description":"Note church out ground recently million top stop. Wonder sit letter great. Media coach mind keep child.\nMove successful add affect. Husband eye left.","estimatedTime":"7 weeks"}'
