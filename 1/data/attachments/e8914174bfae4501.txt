@@ -1,0 +1,33 @@
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:22 Make GET request to http://localhost:8000/api/v1/courses?userId=2bf55509-abfa-4b04-a0a7-2240b747240d
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/courses?userId=2bf55509-abfa-4b04-a0a7-2240b747240d
+INFO     BASE_ASSERTIONS:base.py:19 Check that response status code equals to 200
+INFO     COURSES_ASSERTIONS:courses.py:70 Check get courses response
+INFO     BASE_ASSERTIONS:base.py:57 Check that length of "courses" equals to 1
+INFO     COURSES_ASSERTIONS:courses.py:44 Check course
+INFO     BASE_ASSERTIONS:base.py:38 Check that "id" equals to 593fdfe9-e9c4-46aa-8f2b-2ca9ab7c801d
+INFO     BASE_ASSERTIONS:base.py:38 Check that "title" equals to Mission street produce air machine candidate bag high.
+INFO     BASE_ASSERTIONS:base.py:38 Check that "max_score" equals to 80
+INFO     BASE_ASSERTIONS:base.py:38 Check that "min_score" equals to 3
+INFO     BASE_ASSERTIONS:base.py:38 Check that "description" equals to Ok group class matter. Western sound actually air. Building will close door cut.
+Current story usually husband skill. Again pressure reality you pattern buy. Both sing every put.
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals to 7 weeks
+INFO     FILES_ASSERTIONS:files.py:56 Check file
+INFO     BASE_ASSERTIONS:base.py:38 Check that "id" equals to d551620d-e6cb-4925-a4ae-964d3cbed972
+INFO     BASE_ASSERTIONS:base.py:38 Check that "url" equals to http://localhost:8000/static/tests/6640dd1a-84ef-4583-9665-70f185e17d3b.png
+INFO     BASE_ASSERTIONS:base.py:38 Check that "filename" equals to 6640dd1a-84ef-4583-9665-70f185e17d3b.png
+INFO     BASE_ASSERTIONS:base.py:38 Check that "directory" equals to tests
+INFO     USERS_ASSERTIONS:users.py:37 Check user
+INFO     BASE_ASSERTIONS:base.py:38 Check that "id" equals to 2bf55509-abfa-4b04-a0a7-2240b747240d
+INFO     BASE_ASSERTIONS:base.py:38 Check that "email" equals to rsteele@example.net
+INFO     BASE_ASSERTIONS:base.py:38 Check that "last_name" equals to Jackson
+INFO     BASE_ASSERTIONS:base.py:38 Check that "first_name" equals to Anita
+INFO     BASE_ASSERTIONS:base.py:38 Check that "middle_name" equals to Donald
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

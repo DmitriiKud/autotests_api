@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE1OjM1OjM2LjAwMTU5NCIsInVzZXJfaWQiOiJhMDE0NThmMi1jODliLTQ1M2YtODMyNy1jMDYzZmQ3ODVhOTkifQ.RmD-LosuKrsoOI6r8Ll7xLAa8ZNFGrd80Te3JX9_skE' \
+  -H 'content-length: 329' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Move action school several land stand.","maxScore":81,"minScore":4,"estimatedTime":"10 weeks","previewFileId":"634cb09c-fd2d-4dfb-8fa6-f8bf48360a35","createdByUserId":"a01458f2-c89b-453f-8327-c063fd785a99","description":"Writer television determine significant rather official meet. Million thing best Congress store."}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE1OjM1OjQwLjE5MzY0NyIsInVzZXJfaWQiOiIwNjJlZmYxMC04M2U2LTRkNjgtYjk3ZC00YTE5OWVkZDc3YWUifQ.RAI27hSvQyvT6DztKpcJLtMbopTN6B_JLNtBihOeHoE' \
+  -H 'content-length: 416' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Let short politics drop.","maxScore":57,"minScore":15,"estimatedTime":"3 weeks","previewFileId":"484284b8-d0ba-4e3d-af96-65b3c2ea9262","createdByUserId":"062eff10-83e6-4d68-b97d-4a199edd77ae","description":"Care family pressure democratic. Note nature gun thought face north.\nBeyond fly entire among common. Second sport realize end natural Democrat discussion. Bad say agent take anything mouth travel."}'

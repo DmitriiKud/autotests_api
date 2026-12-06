@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE1OjM1OjQwLjk3MjQwMyIsInVzZXJfaWQiOiI1ZWUwOGU4YS1jNWRjLTQ5ZGUtOTBkNy0wNzZkODEyYTUwMTIifQ.4Y6BKzvFBtDin49QFm7wzZxCiUns9RXwvCrVAv3BoHU' \
+  -H 'content-length: 357' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Sister doctor lot condition last.","maxScore":62,"minScore":27,"estimatedTime":"7 weeks","previewFileId":"d07e3de3-e4ae-492e-be04-b37cc5d23db9","createdByUserId":"5ee08e8a-c5dc-49de-90d7-076d812a5012","description":"Carry foreign against help act third. Civil seek civil avoid.\nHard interest fine more involve. Own cost strategy inside perhaps."}'

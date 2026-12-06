@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE1OjM1OjM5LjcwMTMyMSIsInVzZXJfaWQiOiJlN2U1YTQ1Yy05MmJiLTRmMmEtOTljMS1jYTQ5ZjQ5ZTk0MDUifQ.NeSZ9bJMqaxXNRp6hP-yaghE2lPDEj9FrDa5ILhEWPA' \
+  -H 'content-length: 353' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Set when election follow reduce project actually.","maxScore":70,"minScore":17,"estimatedTime":"5 weeks","previewFileId":"49c6f505-b851-4416-86bb-a4d4fc0c4825","createdByUserId":"e7e5a45c-92bb-4f2a-99c1-ca49f49e9405","description":"Police bar how remain daughter own how. Identify police should there per. In kind side easy moment case fact."}'

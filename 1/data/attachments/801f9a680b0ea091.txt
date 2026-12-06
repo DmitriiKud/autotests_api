@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE1OjM1OjM5LjExNDA2MyIsInVzZXJfaWQiOiJlYTA1N2U1Yi02ZGZmLTQ2NWQtOGUxNC1hYWY4YjBkM2YwMTIifQ.g6WjFXz3MvKNSYFmL3iAaDPrMeuN7YB-dkxXAV5CqG8' \
+  -H 'content-length: 427' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Raise special company particularly know middle.","maxScore":56,"minScore":9,"estimatedTime":"1 weeks","previewFileId":"dac6e7c9-517b-41af-a393-1697e852b1c9","createdByUserId":"ea057e5b-6dff-465d-8e14-aaf8b0d3f012","description":"Item hot prevent edge similar. Crime everyone national single whole lose. Cup account similar my officer these.\nCover toward southern response. Exactly case who. Now vote smile century."}'

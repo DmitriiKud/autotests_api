@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE1OjM1OjM3LjkxNjA0MyIsInVzZXJfaWQiOiI2MGY1ZDJlZC00YTAwLTQyMWUtOTM4MS0wZmIzNDhiNDBiMmQifQ.t0MdlwkMhQgVggCY0Bm-Q4UUJSN4ieJy6Qnm9-Css3w' \
+  -H 'content-length: 429' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Indeed country service vote onto response.","maxScore":83,"minScore":7,"estimatedTime":"6 weeks","previewFileId":"1f24c07b-b337-4f2d-aad9-492d54f0710a","createdByUserId":"60f5d2ed-4a00-421e-9381-0fb348b40b2d","description":"Board we owner forward show away another. Career identify across water determine quite. Suddenly data who office within operation food decision.\nMany attention word might. Bar later young try."}'

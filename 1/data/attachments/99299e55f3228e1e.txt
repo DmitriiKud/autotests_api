@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/d42a9535-94ad-4d8c-af14-ddfb43fff301' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE1OjM1OjM2LjAwMTU5NCIsInVzZXJfaWQiOiJhMDE0NThmMi1jODliLTQ1M2YtODMyNy1jMDYzZmQ3ODVhOTkifQ.RmD-LosuKrsoOI6r8Ll7xLAa8ZNFGrd80Te3JX9_skE' \
+  -H 'content-length: 256' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Cold early investment represent reach likely contain article.","maxScore":54,"minScore":24,"description":"Television yet think whose usually. Nothing space happen. Center film high where. My budget rock south when box.","estimatedTime":"7 weeks"}'

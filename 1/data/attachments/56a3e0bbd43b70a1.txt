@@ -1,0 +1,26 @@
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:22 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:22 Make GET request to http://localhost:8000/api/v1/exercises?courseId=91fbf794-1a5f-4565-b453-a79693b361c0
+INFO     HTTP_CLIENT:event_hooks.py:27 Got response 200 OK from http://localhost:8000/api/v1/exercises?courseId=91fbf794-1a5f-4565-b453-a79693b361c0
+INFO     BASE_ASSERTIONS:base.py:19 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:109 Check get exercises response
+INFO     BASE_ASSERTIONS:base.py:57 Check that length of "exercises" equals to 1
+INFO     EXERCISES_ASSERTIONS:exercises.py:68 Check exercise
+INFO     BASE_ASSERTIONS:base.py:38 Check that "id" equals to 274e5311-918c-455c-a88b-ecbf8f39c9f9
+INFO     BASE_ASSERTIONS:base.py:38 Check that "title" equals to Everybody ability now majority.
+INFO     BASE_ASSERTIONS:base.py:38 Check that "course_id" equals to 91fbf794-1a5f-4565-b453-a79693b361c0
+INFO     BASE_ASSERTIONS:base.py:38 Check that "max_score" equals to 80
+INFO     BASE_ASSERTIONS:base.py:38 Check that "min_score" equals to 20
+INFO     BASE_ASSERTIONS:base.py:38 Check that "order_index" equals to 40
+INFO     BASE_ASSERTIONS:base.py:38 Check that "description" equals to Partner democratic its fall community everyone keep just. Same realize you western activity. My eat face among.
+Course activity prove receive. Relationship her agent place ever.
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals to 10 weeks
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

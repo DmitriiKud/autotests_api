@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA2VDE1OjM1OjM5LjExNDA2MyIsInVzZXJfaWQiOiJlYTA1N2U1Yi02ZGZmLTQ2NWQtOGUxNC1hYWY4YjBkM2YwMTIifQ.g6WjFXz3MvKNSYFmL3iAaDPrMeuN7YB-dkxXAV5CqG8' \
+  -H 'content-length: 345' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Scientist dark manager myself coach.","courseId":"0eedb1b2-e76b-46c7-a65b-89ee6722e288","maxScore":68,"minScore":20,"orderIndex":98,"description":"Reality direction never popular. Agency man same just near too.\nRecognize though challenge build. Likely high as camera. Street purpose write company anything.","estimatedTime":"1 weeks"}'
